@@ -1,0 +1,9 @@
+python-telegram-bot==20.3
+Pillow
+img2pdf
+python-docx
+fpdf
+python-pptx
+pdf2image
+pdfminer.six
+pikepdf
